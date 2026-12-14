@@ -36,7 +36,14 @@ nav a{text-decoration:none}
 .dd:hover .dd-menu,.dd:focus-within .dd-menu{display:block}
 .dd-menu a{display:block;padding:12px 20px;white-space:nowrap;color:#F3F2EE}
 .dd-menu a:hover{background:#2A201A}
-@media(max-width:960px){.hero-img{order:-1}}
+@media(max-width:960px){
+.hero-wrap{flex-direction:column !important;flex-wrap:nowrap !important;align-items:stretch !important;gap:0 !important}
+.hero-text{display:contents}
+.hero-text h1{order:1}
+.hero-img{order:2;max-width:300px !important;margin:8px auto 36px !important}
+.hero-text > p:not(.lab){order:3}
+.hero-text > div{order:4}
+}
 @media(max-width:720px){
 nav[aria-label=Main]{width:100%;gap:0 20px !important}
 .hdr-cta{width:100%;box-sizing:border-box;margin:10px 0 0 !important;min-height:46px !important}
@@ -94,8 +101,8 @@ nav[aria-label=Main]{width:100%;gap:0 20px !important}
 </div>
 </header>
 <section style="padding:clamp(24px,5vw,56px) clamp(20px,5vw,64px) clamp(56px,8vw,96px)">
-<div style="max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:48px 72px">
-<div style="flex:1 1 460px;min-width:0">
+<div class="hero-wrap" style="max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:48px 72px">
+<div class="hero-text" style="flex:1 1 460px;min-width:0">
 <p class="lab" style="color:#B9B8B2">Family Constellations · one to one and in groups</p>
 <h1 style="margin:0 0 28px;font-family:'Jost',system-ui,sans-serif;font-weight:300;font-size:clamp(40px,6vw,70px);line-height:1.06;letter-spacing:-.015em">Uncover the<b> <span class="it" style="font-size: 1.1em; letter-spacing: 0px; font-style: normal">hidden patterns</span></b> holding you back</h1>
 <p style="margin:0 0 40px;max-width:540px;font-size:19px;color:#D9D8D2">Family Constellations sessions and coaching with Norina Shorter for career, relationships, health, and the patterns passed down through generations.</p>
